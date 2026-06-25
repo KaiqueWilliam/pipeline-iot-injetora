@@ -1,0 +1,9 @@
+# Ignora o ambiente virtual
+venv/
+__pycache__/
+
+# IGNORA OS DADOS DA FÁBRICA (Segurança em 1º lugar)
+data/
+
+# Ignora senhas e variáveis de ambiente
+.env
