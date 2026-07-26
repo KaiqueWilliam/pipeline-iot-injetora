@@ -1,0 +1,12 @@
+[project]
+name = "pipeline-iot-injetora"
+version = "0.1.0"
+description = "Pipeline ETL para dados CSV de maquina injetora de plastico."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pandas>=2.3.3",
+    "psycopg2-binary>=2.9.12",
+    "python-dotenv>=1.2.2",
+    "sqlalchemy>=2.0.51",
+]

@@ -1,9 +1,29 @@
-# Ignora o ambiente virtual
+# Ignora ambientes virtuais
 venv/
+.venv/
+projeto-injetora/
 __pycache__/
+.pytest_cache/
+*.pyc
+logs/
+plugins/
 
 # IGNORA OS DADOS DA FÁBRICA (Segurança em 1º lugar)
-data/
+data/*
+data/raw/*
+data/processed/*
+data/warehouse/*
+data/reports/*
+!data/raw/
+!data/processed/
+!data/warehouse/
+!data/reports/
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/warehouse/.gitkeep
+!data/reports/.gitkeep
+*.csv
 
 # Ignora senhas e variáveis de ambiente
 .env
+config/.env
